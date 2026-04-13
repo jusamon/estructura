@@ -1,18 +1,18 @@
 <!DOCTYPE html>
 <html lang="en">
 
-<!--ESTO ES EL CODIGO CSS ORGANIZADO EN EL MISMO DOCUMENTOS-->
+<!--ESTO ES EL CODIGO CSS ORGANIZADO EN EL MISMO DOCUMENTO-->
 <style>
     h1
     {
-        color:red;
+        color:#D51818;
     }
 </style>
 
 <!--ESTO ES EL CODIGO CSS RELACIONADO DESDE UN DOCUMENTO EXTERNO-->
 <head>
-    <link rel="stylesheet" href="css/estilospropios.css">
     <link rel="stylesheet" href="css/estiloDark.css">
+    <link rel="stylesheet" href="css/estilospropios.css">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Caballos</title>
@@ -20,8 +20,6 @@
 </head>
 
 <body>
-
-
     <nav>
     <a href="venta.html">Venta - Ejemplares</a>
     </nav>
@@ -51,7 +49,8 @@
 
 
     <a href="https://es.wikipedia.org/wiki/Equus_ferus_caballus">
-    <img src="imagenes/logo.jpg" width="500">
+    <img src="imagenes/logo.jpg" id="fotologo" class="bordes">
+    <img src="Imagenes/caballoanimado.gif" id="fotoanimada" class="bordes">
     </a>
 <br>
     <iframe <iframe width="500" height="315" src="https://www.youtube.com/embed/CnH2XB3hGFE?si=gkJ4ZSmP6hY-kOHt" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
@@ -95,7 +94,7 @@
 <br>
 <section>
     <h2>Inscripción Equina</h2>
-    <form action="" method="">
+    <form action="" method="" id="formularioInscripcion">
         <label for="raza">Raza:</label>
         <input type="text" name="razCaballo" id="raza_caballo" autocomplete="off" required>
         <br>

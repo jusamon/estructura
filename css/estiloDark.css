@@ -1,3 +1,24 @@
+/*CÓDIGO PARA DAR ESTILO A UN TÍTULO*/
 h1{
     color:gray;
+}
+
+/*CÓDIGO PARA DAR ESTILO A UN ID*/
+#fotologo{
+    width: 150px;
+    height: 150px;
+}
+
+/*CÓDIGO PARA DAR ESTILO A UN ID*/
+#fotoanimada{
+    width: 300px;
+}
+
+/*CÓDIGO PARA DAR ESTILO A UNA CLASE*/
+.bordes{
+    border:2px solid blue;
+}
+
+#formularioInscripcion >label{
+    color:red;
 }
