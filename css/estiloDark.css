@@ -1,0 +1,62 @@
+/*CÓDIGO PARA DAR ESTILO A UN TÍTULO*/
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+h1{
+    color:gray;
+}
+
+/*CÓDIGO PARA DAR ESTILO A UN ID*/
+#fotologo{
+    width: 150px;
+    height: 150px;
+}
+
+/*CÓDIGO PARA DAR ESTILO A UN ID*/
+#fotoanimada{
+    width: 300px;
+}
+
+/*CÓDIGO PARA DAR ESTILO A UNA CLASE*/
+.bordes{
+    border:2px solid blue;
+}
+
+#formularioInscripcion >label{
+    color:red;
+}
+
+h2 ~ p {
+    color: rgb(9, 116, 9);
+    font-weight: bold;
+    font-size: 25px;
+}
+
+#cajaLogo {
+    width: 100%;
+    background-color: blueviolet;    
+}
+
+#textoLogo {
+    color: rgb(219, 205, 79);
+    text-align: center;
+    background-color: blueviolet;
+    font-size: 40px;
+}
+
+.luckiest-guy-regular {
+    font-family: "Luckiest Guy", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.shadows-into-light-regular {
+  font-family: "Shadows Into Light", cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 45px;
+}
