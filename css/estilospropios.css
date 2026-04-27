@@ -1,4 +1,22 @@
-  h1
-    {
-        color:#69ad60;
-    }
+h1 {
+  color:#4c8341;
+}
+
+#menu {
+  background-color: #421f01; /* fondo de la barra completa */
+  padding: 15px;
+  box-shadow: 5px 2px 15px 2px black;
+}
+
+#menu li {
+  color: white;
+  list-style: none;
+  display: inline-block;
+  font: bold 20px;
+  padding-left: 50px;
+}
+
+a {
+  text-decoration: none;
+  color: white;
+}

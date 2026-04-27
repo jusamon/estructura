@@ -38,13 +38,13 @@ h2 ~ p {
 
 #cajaLogo {
     width: 100%;
-    background-color: blueviolet;    
+    background-color: #592b02;    
 }
 
 #textoLogo {
     color: rgb(219, 205, 79);
     text-align: center;
-    background-color: blueviolet;
+    background-color: #592b02;
     font-size: 40px;
 }
 
